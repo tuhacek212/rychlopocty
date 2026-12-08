@@ -136,8 +136,7 @@ DTEND;TZID=Europe/Prague:20261221T200000
 SUMMARY:Led – rozdělený (A → B) + suchá příprava
 LOCATION:ZS Slaný
 DESCRIPTION:Led 17:00–18:30 (ZS Slaný)\, pak suchá příprava 19:00–2
- 0:00 (Hala BIOS Slaný). Předběžný čas – zimák rozpis zatím nezve
- řejnil.
+ 0:00 (Hala BIOS Slaný).
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-ut-led@kkslany.cz
@@ -146,17 +145,16 @@ DTSTART;TZID=Europe/Prague:20261222T170000
 DTEND;TZID=Europe/Prague:20261222T184500
 SUMMARY:Led – rozdělený (A → B)
 LOCATION:ZS Slaný
-DESCRIPTION:+ 20 min docvičení s Radkou Předběžný čas – zimák roz
- pis zatím nezveřejnil.
+DESCRIPTION:+ 20 min docvičení s Radkou
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-ct-led@kkslany.cz
 DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Prague:20261224T060000
-DTEND;TZID=Europe/Prague:20261224T070000
+DTSTART;TZID=Europe/Prague:20261224T070000
+DTEND;TZID=Europe/Prague:20261224T083000
 SUMMARY:Led – sloučený
 LOCATION:ZS Slaný
-DESCRIPTION:Předběžný čas – zimák rozpis zatím nezveřejnil.
+DESCRIPTION:Obvykle 06:00–07:00
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-ct-pohyb-1.sk.+základna@kkslany.cz
@@ -182,8 +180,7 @@ DTEND;TZID=Europe/Prague:20261228T200000
 SUMMARY:Led – rozdělený (A → B) + suchá příprava
 LOCATION:ZS Slaný
 DESCRIPTION:Led 17:00–18:30 (ZS Slaný)\, pak suchá příprava 19:00–2
- 0:00 (Hala BIOS Slaný). Předběžný čas – zimák rozpis zatím nezve
- řejnil.
+ 0:00 (Hala BIOS Slaný).
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-ut-led@kkslany.cz
@@ -192,8 +189,7 @@ DTSTART;TZID=Europe/Prague:20261229T170000
 DTEND;TZID=Europe/Prague:20261229T184500
 SUMMARY:Led – rozdělený (A → B)
 LOCATION:ZS Slaný
-DESCRIPTION:+ 20 min docvičení s Radkou Předběžný čas – zimák roz
- pis zatím nezveřejnil.
+DESCRIPTION:+ 20 min docvičení s Radkou
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-ct-led@kkslany.cz
@@ -202,7 +198,6 @@ DTSTART;TZID=Europe/Prague:20261231T060000
 DTEND;TZID=Europe/Prague:20261231T070000
 SUMMARY:Led – sloučený
 LOCATION:ZS Slaný
-DESCRIPTION:Předběžný čas – zimák rozpis zatím nezveřejnil.
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-ct-pohyb-1.sk.+základna@kkslany.cz
@@ -228,8 +223,7 @@ DTEND;TZID=Europe/Prague:20270104T200000
 SUMMARY:Led – rozdělený (A → B) + suchá příprava
 LOCATION:ZS Slaný
 DESCRIPTION:Led 17:00–18:30 (ZS Slaný)\, pak suchá příprava 19:00–2
- 0:00 (Hala BIOS Slaný). Předběžný čas – zimák rozpis zatím nezve
- řejnil.
+ 0:00 (Hala BIOS Slaný).
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-ut-led@kkslany.cz
@@ -238,8 +232,7 @@ DTSTART;TZID=Europe/Prague:20270105T170000
 DTEND;TZID=Europe/Prague:20270105T184500
 SUMMARY:Led – rozdělený (A → B)
 LOCATION:ZS Slaný
-DESCRIPTION:+ 20 min docvičení s Radkou Předběžný čas – zimák roz
- pis zatím nezveřejnil.
+DESCRIPTION:+ 20 min docvičení s Radkou
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-ct-led@kkslany.cz
@@ -248,7 +241,6 @@ DTSTART;TZID=Europe/Prague:20270107T060000
 DTEND;TZID=Europe/Prague:20270107T070000
 SUMMARY:Led – sloučený
 LOCATION:ZS Slaný
-DESCRIPTION:Předběžný čas – zimák rozpis zatím nezveřejnil.
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-07-ct-pohyb-1.sk.+základna@kkslany.cz
@@ -265,6 +257,15 @@ DTSTART;TZID=Europe/Prague:20270107T180000
 DTEND;TZID=Europe/Prague:20270107T193000
 SUMMARY:Pohybovka s Radkou – 2. sk.
 LOCATION:ZŠ Háje
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-so-led@kkslany.cz
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Prague:20270109T070000
+DTEND;TZID=Europe/Prague:20270109T083000
+SUMMARY:Led – rozdělený (A → B)
+LOCATION:ZS Slaný
+DESCRIPTION:+ 20 min docvičení s Radkou
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-11-po-led@kkslany.cz

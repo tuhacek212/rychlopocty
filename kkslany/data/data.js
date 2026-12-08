@@ -131,7 +131,7 @@ window.KK = {
    "do": "2027-03-31"
   },
   "zimakOk": true,
-  "aktualizovano": "2026-12-08T05:27+01:00",
+  "aktualizovano": "2026-12-08T19:41+01:00",
   "tydny": [
    {
     "tyden": 50,
@@ -430,8 +430,14 @@ window.KK = {
    {
     "tyden": 52,
     "pondeli": "2026-12-21",
-    "zimak": "nezverejneno",
-    "led": null,
+    "zimak": "zverejneno",
+    "led": [
+     {
+      "datum": "2026-12-24",
+      "od": "07:00",
+      "do": "08:30"
+     }
+    ],
     "dny": [
      {
       "datum": "2026-12-21",
@@ -450,7 +456,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        },
        {
         "id": "po-bios",
@@ -480,7 +486,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        }
       ]
      },
@@ -495,9 +501,10 @@ window.KK = {
         "id": "ct-led",
         "typ": "led",
         "misto": "zs",
-        "od": "06:00",
-        "do": "07:00",
-        "stav": "predbezne"
+        "od": "07:00",
+        "do": "08:30",
+        "zmena": "Obvykle 06:00–07:00",
+        "zdroj": "zimak"
        },
        {
         "id": "ct-pohyb",
@@ -543,7 +550,7 @@ window.KK = {
           "skupina": "A"
          }
         ],
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        }
       ]
      },
@@ -556,8 +563,8 @@ window.KK = {
    {
     "tyden": 53,
     "pondeli": "2026-12-28",
-    "zimak": "nezverejneno",
-    "led": null,
+    "zimak": "zverejneno",
+    "led": [],
     "dny": [
      {
       "datum": "2026-12-28",
@@ -576,7 +583,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        },
        {
         "id": "po-bios",
@@ -606,7 +613,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        }
       ]
      },
@@ -623,7 +630,7 @@ window.KK = {
         "misto": "zs",
         "od": "06:00",
         "do": "07:00",
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        },
        {
         "id": "ct-pohyb",
@@ -669,7 +676,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "stav": "nenalezeno"
        }
       ]
      },
@@ -682,8 +689,29 @@ window.KK = {
    {
     "tyden": 1,
     "pondeli": "2027-01-04",
-    "zimak": "nezverejneno",
-    "led": null,
+    "zimak": "zverejneno",
+    "led": [
+     {
+      "datum": "2027-01-04",
+      "od": "17:00",
+      "do": "18:30"
+     },
+     {
+      "datum": "2027-01-05",
+      "od": "17:00",
+      "do": "18:45"
+     },
+     {
+      "datum": "2027-01-07",
+      "od": "06:00",
+      "do": "07:00"
+     },
+     {
+      "datum": "2027-01-09",
+      "od": "07:00",
+      "do": "08:30"
+     }
+    ],
     "dny": [
      {
       "datum": "2027-01-04",
@@ -702,7 +730,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "zdroj": "zimak"
        },
        {
         "id": "po-bios",
@@ -732,7 +760,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "zdroj": "zimak"
        }
       ]
      },
@@ -749,7 +777,7 @@ window.KK = {
         "misto": "zs",
         "od": "06:00",
         "do": "07:00",
-        "stav": "predbezne"
+        "zdroj": "zimak"
        },
        {
         "id": "ct-pohyb",
@@ -785,8 +813,8 @@ window.KK = {
         "typ": "led",
         "misto": "zs",
         "poznamka": "+ 20 min docvičení s Radkou",
-        "od": null,
-        "do": null,
+        "od": "07:00",
+        "do": "08:30",
         "casti": [
          {
           "skupina": "A"
@@ -795,7 +823,7 @@ window.KK = {
           "skupina": "B"
          }
         ],
-        "stav": "predbezne"
+        "zdroj": "zimak"
        }
       ]
      },
