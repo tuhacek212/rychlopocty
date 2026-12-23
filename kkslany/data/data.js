@@ -131,7 +131,7 @@ window.KK = {
    "do": "2027-03-31"
   },
   "zimakOk": true,
-  "aktualizovano": "2026-12-22T20:26+01:00",
+  "aktualizovano": "2026-12-23T02:27+01:00",
   "tydny": [
    {
     "tyden": 52,
