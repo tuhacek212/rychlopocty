@@ -131,141 +131,8 @@ window.KK = {
    "do": "2027-03-31"
   },
   "zimakOk": true,
-  "aktualizovano": "2026-12-27T20:51+01:00",
+  "aktualizovano": "2026-12-28T02:17+01:00",
   "tydny": [
-   {
-    "tyden": 52,
-    "pondeli": "2026-12-21",
-    "zimak": "zverejneno",
-    "led": [
-     {
-      "datum": "2026-12-24",
-      "od": "07:00",
-      "do": "08:30"
-     }
-    ],
-    "dny": [
-     {
-      "datum": "2026-12-21",
-      "treninky": [
-       {
-        "id": "po-led",
-        "typ": "led",
-        "misto": "zs",
-        "od": "17:00",
-        "do": "18:30",
-        "casti": [
-         {
-          "skupina": "A"
-         },
-         {
-          "skupina": "B"
-         }
-        ],
-        "stav": "nenalezeno"
-       },
-       {
-        "id": "po-bios",
-        "typ": "sucho",
-        "misto": "bios",
-        "navazuje": "po-led",
-        "od": "19:00",
-        "do": "20:00"
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-22",
-      "treninky": [
-       {
-        "id": "ut-led",
-        "typ": "led",
-        "misto": "zs",
-        "poznamka": "+ 20 min docvičení s Radkou",
-        "od": "17:00",
-        "do": "18:45",
-        "casti": [
-         {
-          "skupina": "A"
-         },
-         {
-          "skupina": "B"
-         }
-        ],
-        "stav": "nenalezeno"
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-23",
-      "treninky": []
-     },
-     {
-      "datum": "2026-12-24",
-      "treninky": [
-       {
-        "id": "ct-led",
-        "typ": "led",
-        "misto": "zs",
-        "od": "07:00",
-        "do": "08:30",
-        "zmena": "Obvykle 06:00–07:00",
-        "zdroj": "zimak"
-       },
-       {
-        "id": "ct-pohyb",
-        "typ": "pohyb",
-        "misto": "haje",
-        "popis": "Pohybovka s Radkou",
-        "od": "17:00",
-        "do": "19:30",
-        "casti": [
-         {
-          "skupina": "1. sk. + základna",
-          "od": "17:00",
-          "do": "18:15"
-         },
-         {
-          "skupina": "2. sk.",
-          "od": "18:00",
-          "do": "19:30"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-25",
-      "treninky": []
-     },
-     {
-      "datum": "2026-12-26",
-      "treninky": [
-       {
-        "id": "so-led",
-        "typ": "led",
-        "misto": "zs",
-        "poznamka": "+ 20 min docvičení s Radkou",
-        "od": null,
-        "do": null,
-        "casti": [
-         {
-          "skupina": "B"
-         },
-         {
-          "skupina": "A"
-         }
-        ],
-        "stav": "nenalezeno"
-       }
-      ]
-     },
-     {
-      "datum": "2026-12-27",
-      "treninky": []
-     }
-    ]
-   },
    {
     "tyden": 53,
     "pondeli": "2026-12-28",
@@ -913,6 +780,132 @@ window.KK = {
      },
      {
       "datum": "2027-01-31",
+      "treninky": []
+     }
+    ]
+   },
+   {
+    "tyden": 5,
+    "pondeli": "2027-02-01",
+    "zimak": "nezverejneno",
+    "led": null,
+    "dny": [
+     {
+      "datum": "2027-02-01",
+      "treninky": [
+       {
+        "id": "po-led",
+        "typ": "led",
+        "misto": "zs",
+        "od": "17:00",
+        "do": "18:30",
+        "casti": [
+         {
+          "skupina": "A"
+         },
+         {
+          "skupina": "B"
+         }
+        ],
+        "stav": "predbezne"
+       },
+       {
+        "id": "po-bios",
+        "typ": "sucho",
+        "misto": "bios",
+        "navazuje": "po-led",
+        "od": "19:00",
+        "do": "20:00"
+       }
+      ]
+     },
+     {
+      "datum": "2027-02-02",
+      "treninky": [
+       {
+        "id": "ut-led",
+        "typ": "led",
+        "misto": "zs",
+        "poznamka": "+ 20 min docvičení s Radkou",
+        "od": "17:00",
+        "do": "18:45",
+        "casti": [
+         {
+          "skupina": "A"
+         },
+         {
+          "skupina": "B"
+         }
+        ],
+        "stav": "predbezne"
+       }
+      ]
+     },
+     {
+      "datum": "2027-02-03",
+      "treninky": []
+     },
+     {
+      "datum": "2027-02-04",
+      "treninky": [
+       {
+        "id": "ct-led",
+        "typ": "led",
+        "misto": "zs",
+        "od": "06:00",
+        "do": "07:00",
+        "stav": "predbezne"
+       },
+       {
+        "id": "ct-pohyb",
+        "typ": "pohyb",
+        "misto": "haje",
+        "popis": "Pohybovka s Radkou",
+        "od": "17:00",
+        "do": "19:30",
+        "casti": [
+         {
+          "skupina": "1. sk. + základna",
+          "od": "17:00",
+          "do": "18:15"
+         },
+         {
+          "skupina": "2. sk.",
+          "od": "18:00",
+          "do": "19:30"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "datum": "2027-02-05",
+      "treninky": []
+     },
+     {
+      "datum": "2027-02-06",
+      "treninky": [
+       {
+        "id": "so-led",
+        "typ": "led",
+        "misto": "zs",
+        "poznamka": "+ 20 min docvičení s Radkou",
+        "od": null,
+        "do": null,
+        "casti": [
+         {
+          "skupina": "A"
+         },
+         {
+          "skupina": "B"
+         }
+        ],
+        "stav": "predbezne"
+       }
+      ]
+     },
+     {
+      "datum": "2027-02-07",
       "treninky": []
      }
     ]
